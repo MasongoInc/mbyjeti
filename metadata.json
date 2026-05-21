@@ -1,0 +1,6 @@
+{
+  "name": "Mbyjeti",
+  "description": "Smart financial allocator for Consolidated and custom subaccounts with dynamic allocation ratios and automatic inter-account debt repayment, linked to M-Pesa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
